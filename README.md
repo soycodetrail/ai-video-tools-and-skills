@@ -10,7 +10,7 @@
 >
 > - 支持 **13 个制作环节筛选** + **「先试 / 看条件 / 先别碰」三级过滤** + **关键词实时搜索** + **安装命令一键复制**
 > - 配套主站 [**AI 技能工坊 · 视频创作**](https://soycodetrail.top/skills?tab=video)（按 GitHub Star 热度浏览海量视频类 Agent Skill）
-> - 访问主站首页 [**https://soycodetrail.top**](https://soycodetrail.top) 探索更多 AI 学习资源：[Vibe Coding 作品展](https://soycodetrail.top/vibe-coding) · [DeepSeek Harness 插件库](https://soycodetrail.top/dsh-plugins) · [AI 技能工坊](https://soycodetrail.top/skills) · [开源书籍宝库](https://soycodetrail.top/books)
+> - 访问主站首页 [**https://soycodetrail.top**](https://soycodetrail.top) 探索更多 AI 学习资源：[Vibe Coding 作品展](https://soycodetrail.top/vibe-coding) · [DeepSeek Harness 插件库](https://soycodetrail.top/dsh-plugins) · [AI 技能工坊](https://soycodetrail.top/skills) · [开源书籍宝库](https://soycodetrail.top/books) · [加入交流群](#加入学习交流群)
 
 > 我用 helium 总结了全网 AI 视频制作 Skill 和工具，按十三类整理，逐项核了官方地址和装法，并分了级：**先试 / 看条件 / 先别碰**。不用全装，先看你手里有什么素材、想做哪种视频，再照名单选一两个真用起来。
 
@@ -797,6 +797,16 @@
 - **独立在线站（GitHub Pages）**：[https://soycodetrail.github.io/ai-video-tools-and-skills/](https://soycodetrail.github.io/ai-video-tools-and-skills/)
 - **AI 技能工坊 · 视频创作**：[https://soycodetrail.top/skills?tab=video](https://soycodetrail.top/skills?tab=video)（按 Star 热度浏览更多视频 Agent Skill）
 - **豆码涌现学习站主站**：[https://soycodetrail.top](https://soycodetrail.top)（[Vibe Coding 作品展](https://soycodetrail.top/vibe-coding) · [DeepSeek Harness 插件库](https://soycodetrail.top/dsh-plugins) · [开源书籍宝库](https://soycodetrail.top/books)）
+
+## 加入学习交流群
+
+> **想一起折腾 AI 视频、少踩坑、第一时间拿最新工具？欢迎扫码进【豆码涌现】学习交流群**
+>
+> - 群内同步更新 **AI 视频工具 / Agent Skill / 开源好书 / Vibe Coding 作品**
+> - 安装报错、选型纠结、想法卡壳，群里直接问，大家一起帮你看
+> - **群码 7 天内有效**；若提示过期或满员，加微信 `beancode2665` 备注「**入群**」拉你进来
+
+<img src="assets/wechat-group-qr-light.png" alt="【豆码涌现】学习站微信群二维码" width="220" />
 
 ## 关注豆奶与程序猫
 
