@@ -793,9 +793,18 @@
 
 ## 主站与系列资源
 
-- **在线检索版（推荐）**：[https://soycodetrail.top/ai-video](https://soycodetrail.top/ai-video)（筛选 / 搜索 / 一键复制装法）
+- **主站在线检索版（推荐）**：[https://soycodetrail.top/ai-video](https://soycodetrail.top/ai-video)（免登录秒搜 / 13 环节筛选 / 命令一键复制）
+- **独立在线站（GitHub Pages）**：[https://soycodetrail.github.io/ai-video-tools-and-skills/](https://soycodetrail.github.io/ai-video-tools-and-skills/)
 - **AI 技能工坊 · 视频创作**：[https://soycodetrail.top/skills?tab=video](https://soycodetrail.top/skills?tab=video)（按 Star 热度浏览更多视频 Agent Skill）
-- **豆码涌现学习站主站**：[https://soycodetrail.top](https://soycodetrail.top)（AI 学习、编程、英语、效率工具与系列开源资源）
+- **豆码涌现学习站主站**：[https://soycodetrail.top](https://soycodetrail.top)（[Vibe Coding 作品展](https://soycodetrail.top/vibe-coding) · [DeepSeek Harness 插件库](https://soycodetrail.top/dsh-plugins) · [开源书籍宝库](https://soycodetrail.top/books)）
+
+## 关注豆奶与程序猫
+
+- **小红书**：[豆奶与程序猫](https://www.xiaohongshu.com/search_result?keyword=%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB&source=web_search_result_notes)
+- **抖音**：[豆奶与程序猫](https://www.douyin.com/search/%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB?type=user)
+- **B站**：[豆奶与程序猫](https://search.bilibili.com/upuser?keyword=%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB)
+- **微信 / 交流**：`beancode2665`（备注「AI视频」）
+- **飞书导入优化版**：[feishu-export.md](feishu-export.md)（可直接导入飞书云文档）
 
 ---
 
