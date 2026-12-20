@@ -1,12 +1,21 @@
-# AI 视频制作 Skill 全名单 · 143 个
+# AI 视频制作工具与 Skill 全名单
 
-> 我用 helium 总结了 143 个 AI 视频制作 Skill 和工具，按十三类整理，逐项核了官方地址和装法，并分了级：**先试 / 看条件 / 先别碰**。不用全装，先看你手里有什么素材、想做哪种视频，再照名单选一两个真用起来。
+[![在线检索版](https://img.shields.io/badge/在线检索版-soycodetrail.top%2Fai--video-6366f1?style=for-the-badge)](https://soycodetrail.top/ai-video)
+[![豆码涌现学习站](https://img.shields.io/badge/主站-豆码涌现学习站-16a34a?style=for-the-badge)](https://soycodetrail.top)
+[![GitHub stars](https://img.shields.io/github/stars/soycodetrail/ai-video-tools-and-skills?style=social)](https://github.com/soycodetrail/ai-video-tools-and-skills)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)
+
+> **在线交互检索版已上线主站：[豆码涌现学习站 · AI 视频工具与 Skill 精选指南](https://soycodetrail.top/ai-video)**
+>
+> - 支持 **13 个制作环节筛选** + **「先试 / 看条件 / 先别碰」三级过滤** + **关键词实时搜索** + **安装命令一键复制**
+> - 配套主站 [**AI 技能工坊 · 视频创作**](https://soycodetrail.top/skills?tab=video)（按 GitHub Star 热度浏览海量视频类 Agent Skill）
+> - 访问主站首页 [**https://soycodetrail.top**](https://soycodetrail.top) 探索更多 AI 学习资源：[Vibe Coding 作品展](https://soycodetrail.top/vibe-coding) · [DeepSeek Harness 插件库](https://soycodetrail.top/dsh-plugins) · [AI 技能工坊](https://soycodetrail.top/skills) · [开源书籍宝库](https://soycodetrail.top/books)
+
+> 我用 helium 总结了全网 AI 视频制作 Skill 和工具，按十三类整理，逐项核了官方地址和装法，并分了级：**先试 / 看条件 / 先别碰**。不用全装，先看你手里有什么素材、想做哪种视频，再照名单选一两个真用起来。
 
 > **持续补充中**：这个仓库会一直持续补充、持续更新。新的 AI 视频制作工具和 Skill 会不断收进来，过时的、停维的、不好用的也会及时标注或移出；每一项的地址、装法和分级都会复核后更新。欢迎 Star 收藏，也欢迎提 Issue 推荐你实测好用的工具。
 
 > 飞书文档版：https://zcn93dhcbthz.feishu.cn/docx/Go52drAhfo0QVixy3X5cmIG9nQc
-
-[![GitHub stars](https://img.shields.io/github/stars/soycodetrail/ai-video-tools-and-skills?style=social)](https://github.com/soycodetrail/ai-video-tools-and-skills)
 
 ## 怎么选
 
@@ -778,6 +787,14 @@
 
 - 地址：未核实线索（类别）
 - 怎么装/怎么用：不装：指靠星数榜单选工具的做法，无官方地址
+
+---
+
+## 主站与系列资源
+
+- **在线检索版（推荐）**：[https://soycodetrail.top/ai-video](https://soycodetrail.top/ai-video)（筛选 / 搜索 / 一键复制装法）
+- **AI 技能工坊 · 视频创作**：[https://soycodetrail.top/skills?tab=video](https://soycodetrail.top/skills?tab=video)（按 Star 热度浏览更多视频 Agent Skill）
+- **豆码涌现学习站主站**：[https://soycodetrail.top](https://soycodetrail.top)（AI 学习、编程、英语、效率工具与系列开源资源）
 
 ---
 
