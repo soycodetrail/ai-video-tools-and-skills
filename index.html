@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI 视频制作工具与 Skill 精选指南 · 豆码涌现学习站</title>
+  <meta name="description" content="持续扩充的 AI 视频制作工具与 Skill 全名单，按制作环节分类并标注先试 / 看条件 / 先别碰三级评测，支持实时搜索与安装命令一键复制。" />
+  <style>
+    :root {
+      --bg: #f6f7f2;
+      --surface: #ffffff;
+      --surface-2: #eff2e8;
+      --border: #dce2d2;
+      --text: #1f2922;
+      --text-2: #4b594e;
+      --text-m: #6d7c70;
+      --primary: #5e740b;
+      --primary-bg: rgba(94, 116, 11, 0.1);
+      --ok: #15803d;
+      --ok-bg: rgba(21, 128, 61, 0.1);
+      --warn: #b45309;
+      --warn-bg: rgba(180, 83, 9, 0.1);
+      --bad: #b91c1c;
+      --bad-bg: rgba(185, 28, 28, 0.1);
+      --radius: 14px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111613;
+        --surface: #19211c;
+        --surface-2: #222d26;
+        --border: #2e3b33;
+        --text: #eef4ef;
+        --text-2: #b9c7bc;
+        --text-m: #849688;
+        --primary: #a3c43c;
+        --primary-bg: rgba(163, 196, 60, 0.14);
+        --ok: #4ade80;
+        --ok-bg: rgba(74, 222, 128, 0.14);
+        --warn: #fbbf24;
+        --warn-bg: rgba(251, 191, 36, 0.14);
+        --bad: #f87171;
+        --bad-bg: rgba(248, 113, 113, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar__inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 0.92rem;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .brand span { color: var(--primary); }
+    .topbar__links { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .btn--primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+    @media (prefers-color-scheme: dark) {
+      .btn--primary { color: #111613; }
+    }
+    .wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px 16px 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+    }
+    .eyebrow {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-bg);
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.4rem, 2.5vw, 1.95rem);
+      letter-spacing: -0.02em;
+    }
+    .sub {
+      margin: 0 0 14px;
+      color: var(--text-2);
+      font-size: 0.9rem;
+      max-width: 780px;
+    }
+    .stats { display: flex; flex-wrap: wrap; gap: 8px; }
+    .stat {
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text-2);
+    }
+    .stat--try { color: var(--ok); background: var(--ok-bg); border-color: transparent; }
+    .stat--cond { color: var(--warn); background: var(--warn-bg); border-color: transparent; }
+    .stat--avoid { color: var(--bad); background: var(--bad-bg); border-color: transparent; }
+    .toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+    .tab {
+      padding: 6px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-2);
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .tab.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+    @media (prefers-color-scheme: dark) {
+      .tab.active { color: #111613; }
+    }
+    .search {
+      flex: 1;
+      min-width: 240px;
+      max-width: 380px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.84rem;
+    }
+    .chips { display: flex; flex-wrap: wrap; gap: 7px; }
+    .chip {
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text-2);
+      font-size: 0.75rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .chip.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+    @media (prefers-color-scheme: dark) {
+      .chip.active { color: #111613; }
+    }
+    .meta-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.8rem;
+      color: var(--text-2);
+    }
+    .meta-bar a { color: var(--primary); font-weight: 600; text-decoration: none; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+    @media (max-width: 1000px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } .search { max-width: none; min-width: 100%; } }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .card--avoid { background: color-mix(in srgb, var(--bad) 4%, var(--surface)); }
+    .card__head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .card__cat { font-size: 0.7rem; font-weight: 600; color: var(--text-m); }
+    .badge {
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.68rem;
+      font-weight: 700;
+    }
+    .badge--try { color: var(--ok); background: var(--ok-bg); }
+    .badge--conditional { color: var(--warn); background: var(--warn-bg); }
+    .badge--avoid { color: var(--bad); background: var(--bad-bg); }
+    .card__title {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .card__title h2 { margin: 0; font-size: 0.98rem; }
+    .card__title span { font-size: 0.74rem; color: var(--primary); font-weight: 600; }
+    .card__desc {
+      margin: 0;
+      font-size: 0.8rem;
+      color: var(--text-2);
+      flex: 1;
+    }
+    .cmd {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 8px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+    }
+    .cmd__kind {
+      flex-shrink: 0;
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-size: 0.65rem;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-bg);
+    }
+    .cmd code {
+      flex: 1;
+      min-width: 0;
+      font-size: 0.72rem;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .cmd button, .cmd a {
+      flex-shrink: 0;
+      padding: 3px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-2);
+      font-size: 0.7rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .card__foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.74rem;
+      color: var(--text-m);
+    }
+    .card__foot a { color: var(--primary); font-weight: 700; text-decoration: none; }
+    footer {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.82rem;
+      color: var(--text-2);
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="https://soycodetrail.top" target="_blank" rel="noopener noreferrer">
+        <span>豆码涌现学习站</span> · AI 视频工具与 Skill
+      </a>
+      <div class="topbar__links">
+        <a class="btn btn--primary" href="https://soycodetrail.top/ai-video" target="_blank" rel="noopener noreferrer">主站完整版</a>
+        <a class="btn" href="https://soycodetrail.top/skills?tab=video" target="_blank" rel="noopener noreferrer">AI 技能工坊 · 视频</a>
+        <a class="btn" href="https://github.com/soycodetrail/ai-video-tools-and-skills" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <span class="eyebrow">持续扩充 · 豆码涌现系列开源资源</span>
+      <h1>AI 视频制作工具与 Skill 精选指南</h1>
+      <p class="sub" id="hero-sub">正在加载最新数据…</p>
+      <div class="stats" id="hero-stats"></div>
+    </section>
+
+    <div class="toolbar">
+      <div class="tabs" id="verdict-tabs"></div>
+      <input id="search" class="search" type="search" placeholder="搜索工具名、用途、安装命令或分类…" />
+    </div>
+
+    <div class="chips" id="cat-chips"></div>
+
+    <div class="meta-bar">
+      <span id="result-count"></span>
+      <a href="https://soycodetrail.top" target="_blank" rel="noopener noreferrer">前往主站探索 Vibe Coding / DSH 插件 / 开源书籍 →</a>
+    </div>
+
+    <section class="grid" id="grid"></section>
+
+    <footer>
+      <span>整理：豆奶与程序猫 · 内容持续扩充中，欢迎 Star 或提 Issue 推荐工具。</span>
+      <div class="topbar__links">
+        <a class="btn btn--primary" href="https://soycodetrail.top" target="_blank" rel="noopener noreferrer">访问主站 soycodetrail.top</a>
+        <a class="btn" href="https://github.com/soycodetrail/ai-video-tools-and-skills" target="_blank" rel="noopener noreferrer">Star / 提 Issue</a>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    const KIND_LABELS = { official: '命令', clone: '克隆', releases: '安装包', url: '网址' };
+    const SOURCE_LABELS = { github: '开源仓库', desktop: '桌面软件', web: '在线网页', unverified: '待核实' };
+
+    let DATA = null;
+    let verdict = 'all';
+    let category = 'all';
+    let query = '';
+
+    function esc(s) {
+      return String(s ?? '').replace(/[&<>"']/g, (c) => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[c]));
+    }
+
+    function matches(item) {
+      if (verdict !== 'all' && item.verdict !== verdict) return false;
+      if (category !== 'all' && item.categoryId !== category) return false;
+      if (!query) return true;
+      const q = query.toLowerCase();
+      return (
+        item.name.toLowerCase().includes(q) ||
+        item.tagline.toLowerCase().includes(q) ||
+        item.categoryLabel.toLowerCase().includes(q) ||
+        item.installText.toLowerCase().includes(q) ||
+        (item.installCommand || '').toLowerCase().includes(q)
+      );
+    }
+
+    function render() {
+      const items = DATA.items.filter(matches);
+      document.getElementById('result-count').innerHTML = `匹配 <b>${items.length}</b> 项`;
+
+      const vTabs = [
+        ['all', '全部', DATA.totalCount],
+        ['try', '先试', DATA.verdictCounts.try],
+        ['conditional', '看条件', DATA.verdictCounts.conditional],
+        ['avoid', '先别碰', DATA.verdictCounts.avoid],
+      ];
+      document.getElementById('verdict-tabs').innerHTML = vTabs.map(([k, l, c]) =>
+        `<button class="tab ${verdict === k ? 'active' : ''}" data-verdict="${k}">${l} ${c}</button>`
+      ).join('');
+
+      document.getElementById('cat-chips').innerHTML =
+        `<button class="chip ${category === 'all' ? 'active' : ''}" data-cat="all">全部环节 ${DATA.totalCount}</button>` +
+        DATA.categories.map((cat) =>
+          `<button class="chip ${category === cat.id ? 'active' : ''}" data-cat="${esc(cat.id)}">${esc(cat.shortLabel)} ${cat.count}</button>`
+        ).join('');
+
+      document.getElementById('grid').innerHTML = items.map((item) => {
+        const cmdBlock = item.installCommand
+          ? `<div class="cmd">
+               <span class="cmd__kind">${KIND_LABELS[item.commandKind] || '命令'}</span>
+               <code title="${esc(item.installCommand)}">${esc(item.installCommand)}</code>
+               ${item.commandKind === 'releases' || item.commandKind === 'url'
+                 ? `<a href="${esc(item.installCommand)}" target="_blank" rel="noopener noreferrer">${item.commandKind === 'releases' ? '下载' : '直达'}</a>`
+                 : ''}
+               <button type="button" data-copy="${esc(item.installCommand)}">复制</button>
+             </div>`
+          : '';
+        const link = item.isVerified && item.url
+          ? `<a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">${item.sourceType === 'github' ? 'GitHub' : '官方入口'}</a>`
+          : `<span>${esc(item.urlText || '未核实线索')}</span>`;
+        return `<article class="card card--${esc(item.verdict)}">
+          <div class="card__head">
+            <span class="card__cat">${esc(item.categoryLabel)}</span>
+            <span class="badge badge--${esc(item.verdict)}">${esc(item.verdictLabel)}</span>
+          </div>
+          <div class="card__title">
+            <h2>${esc(item.name)}</h2>
+            ${item.tagline ? `<span>${esc(item.tagline)}</span>` : ''}
+          </div>
+          <p class="card__desc">${esc(item.installText)}</p>
+          ${cmdBlock}
+          <div class="card__foot">
+            <span>${SOURCE_LABELS[item.sourceType] || '待核实'}</span>
+            ${link}
+          </div>
+        </article>`;
+      }).join('');
+    }
+
+    document.addEventListener('click', (e) => {
+      const vt = e.target.closest('[data-verdict]');
+      if (vt) { verdict = vt.dataset.verdict; render(); return; }
+      const ct = e.target.closest('[data-cat]');
+      if (ct) { category = ct.dataset.cat; render(); return; }
+      const cp = e.target.closest('[data-copy]');
+      if (cp) {
+        navigator.clipboard.writeText(cp.dataset.copy).then(() => {
+          cp.textContent = '已复制';
+          setTimeout(() => { cp.textContent = '复制'; }, 1500);
+        });
+      }
+    });
+
+    document.getElementById('search').addEventListener('input', (e) => {
+      query = e.target.value.trim();
+      render();
+    });
+
+    fetch('./data/tools.json')
+      .then((r) => r.json())
+      .then((json) => {
+        DATA = json;
+        document.getElementById('hero-sub').textContent =
+          `按 ${json.categoryCount} 个制作环节整理的持续更新清单，逐项核验官方地址与装法，分为先试 / 看条件 / 先别碰三级。`;
+        document.getElementById('hero-stats').innerHTML = [
+          `<span class="stat">当前收录 ${json.totalCount} 项</span>`,
+          `<span class="stat stat--try">先试 ${json.verdictCounts.try}</span>`,
+          `<span class="stat stat--cond">看条件 ${json.verdictCounts.conditional}</span>`,
+          `<span class="stat stat--avoid">避坑 ${json.verdictCounts.avoid}</span>`,
+          json.verifiedPeriod ? `<span class="stat">核验于 ${esc(json.verifiedPeriod)}</span>` : '',
+        ].join('');
+        render();
+      });
+  </script>
+</body>
+</html>

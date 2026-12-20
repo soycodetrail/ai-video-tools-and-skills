@@ -1,6 +1,7 @@
 # AI 视频制作工具与 Skill 全名单
 
-[![在线检索版](https://img.shields.io/badge/在线检索版-soycodetrail.top%2Fai--video-6366f1?style=for-the-badge)](https://soycodetrail.top/ai-video)
+[![在线检索版](https://img.shields.io/badge/主站版-soycodetrail.top%2Fai--video-6366f1?style=for-the-badge)](https://soycodetrail.top/ai-video)
+[![GitHub Pages](https://img.shields.io/badge/独立在线站-GitHub%20Pages-0ea5e9?style=for-the-badge)](https://soycodetrail.github.io/ai-video-tools-and-skills/)
 [![豆码涌现学习站](https://img.shields.io/badge/主站-豆码涌现学习站-16a34a?style=for-the-badge)](https://soycodetrail.top)
 [![GitHub stars](https://img.shields.io/github/stars/soycodetrail/ai-video-tools-and-skills?style=social)](https://github.com/soycodetrail/ai-video-tools-and-skills)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)
